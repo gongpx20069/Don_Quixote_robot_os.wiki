@@ -1,2 +1,2 @@
 Welcome to the Don_Quixote_robot_os wiki!
-欢迎查阅堂基科德
+欢迎查阅堂吉诃德Wiki，在这里你将理解堂吉诃德是如何工作，并如何以堂吉诃德为基础开发自己的个性化智能家居机器人。
